@@ -1,0 +1,15 @@
+{
+  "title": "Kalman Filter",
+  "tagline": "Kalman Filter Mathematical Derivation",
+  "shortSummary": "Deriving linear gaussian noise kalman filter from scratch using fundamental mathematics",
+  "github": {
+    "repoUrl": "https://github.com/AvikYadav/KalmanFilter",
+    "coverImagePath": "images/cover.png",
+    "showcaseImagePath": "images/show.png"
+  },
+
+  "deployment": {
+    "isLive": false,
+    "liveUrl": ""
+  }
+}
